@@ -24,7 +24,7 @@ Meta: ingresos pasivos con productos digitales (guías PDF) sobre terrenos y tr�
 - [x] Cómo comprar un solar en un proyecto o lotificación sin riesgo
 - [x] Comprar un terreno a herederos: qué es la determinación de herederos
 - [x] Cómo verificar un título de propiedad en RD paso a paso
-- [ ] ¿Se elimina el 3% de transferencia inmobiliaria? Qué dice la Ley 30-26
+- [x] ¿Se elimina el 3% de transferencia inmobiliaria? Qué dice la Ley 30-26
 - [ ] Cuántos metros tiene una tarea y cómo convertir tareas a m²
 - [ ] Comprar terreno siendo dominicano en el exterior: poderes y remesas
 - [ ] Contrato de compraventa de terreno: cláusulas que no pueden faltar
@@ -52,3 +52,4 @@ Meta: ingresos pasivos con productos digitales (guías PDF) sobre terrenos y tr�
 - 2026-11-27: artículo comprar-solar-proyecto-lotificacion-sin-riesgo
 - 2026-11-28: artículo comprar-terreno-a-herederos-determinacion-de-herederos
 - 2026-11-29: artículo como-verificar-titulo-de-propiedad-rd-paso-a-paso
+- 2026-11-30: artículo se-elimina-el-3-de-transferencia-inmobiliaria-ley-30-26
