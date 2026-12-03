@@ -27,7 +27,7 @@ Meta: ingresos pasivos con productos digitales (guías PDF) sobre terrenos y tr�
 - [x] ¿Se elimina el 3% de transferencia inmobiliaria? Qué dice la Ley 30-26
 - [x] Cuántos metros tiene una tarea y cómo convertir tareas a m²
 - [x] Comprar terreno siendo dominicano en el exterior: poderes y remesas
-- [ ] Contrato de compraventa de terreno: cláusulas que no pueden faltar
+- [x] Contrato de compraventa de terreno: cláusulas que no pueden faltar
 - [ ] Qué es el IPI y quién lo paga
 - [ ] Terrenos sin título: riesgos y qué es el saneamiento
 - [ ] Hipoteca sobre un terreno: cómo saber si tiene y cómo cancelarla
@@ -55,3 +55,4 @@ Meta: ingresos pasivos con productos digitales (guías PDF) sobre terrenos y tr�
 - 2026-11-30: artículo se-elimina-el-3-de-transferencia-inmobiliaria-ley-30-26
 - 2026-12-01: artículo cuantos-metros-tiene-una-tarea-convertir-tareas-a-m2
 - 2026-12-02: artículo comprar-terreno-desde-el-exterior-poderes-y-remesas
+- 2026-12-03: artículo contrato-compraventa-terreno-clausulas-que-no-pueden-faltar
