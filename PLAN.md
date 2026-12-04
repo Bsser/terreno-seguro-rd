@@ -28,7 +28,7 @@ Meta: ingresos pasivos con productos digitales (guías PDF) sobre terrenos y tr�
 - [x] Cuántos metros tiene una tarea y cómo convertir tareas a m²
 - [x] Comprar terreno siendo dominicano en el exterior: poderes y remesas
 - [x] Contrato de compraventa de terreno: cláusulas que no pueden faltar
-- [ ] Qué es el IPI y quién lo paga
+- [x] Qué es el IPI y quién lo paga
 - [ ] Terrenos sin título: riesgos y qué es el saneamiento
 - [ ] Hipoteca sobre un terreno: cómo saber si tiene y cómo cancelarla
 - [ ] Servidumbre de paso: qué pasa si el terreno no tiene acceso
@@ -56,3 +56,4 @@ Meta: ingresos pasivos con productos digitales (guías PDF) sobre terrenos y tr�
 - 2026-12-01: artículo cuantos-metros-tiene-una-tarea-convertir-tareas-a-m2
 - 2026-12-02: artículo comprar-terreno-desde-el-exterior-poderes-y-remesas
 - 2026-12-03: artículo contrato-compraventa-terreno-clausulas-que-no-pueden-faltar
+- 2026-12-04: artículo que-es-el-ipi-y-quien-lo-paga
