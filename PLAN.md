@@ -30,7 +30,7 @@ Meta: ingresos pasivos con productos digitales (guías PDF) sobre terrenos y tr�
 - [x] Contrato de compraventa de terreno: cláusulas que no pueden faltar
 - [x] Qué es el IPI y quién lo paga
 - [x] Terrenos sin título: riesgos y qué es el saneamiento
-- [ ] Hipoteca sobre un terreno: cómo saber si tiene y cómo cancelarla
+- [x] Hipoteca sobre un terreno: cómo saber si tiene y cómo cancelarla
 - [ ] Servidumbre de paso: qué pasa si el terreno no tiene acceso
 - [ ] Franja de 60 metros en la costa: qué se puede construir
 - [ ] Cómo elegir un agrimensor y qué debe entregarte
@@ -58,3 +58,4 @@ Meta: ingresos pasivos con productos digitales (guías PDF) sobre terrenos y tr�
 - 2026-12-03: artículo contrato-compraventa-terreno-clausulas-que-no-pueden-faltar
 - 2026-12-04: artículo que-es-el-ipi-y-quien-lo-paga
 - 2026-12-05: artículo terrenos-sin-titulo-riesgos-y-saneamiento
+- 2026-12-06: artículo hipoteca-sobre-terreno-como-saber-si-tiene-y-como-cancelarla
