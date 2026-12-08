@@ -32,7 +32,7 @@ Meta: ingresos pasivos con productos digitales (guías PDF) sobre terrenos y tr�
 - [x] Terrenos sin título: riesgos y qué es el saneamiento
 - [x] Hipoteca sobre un terreno: cómo saber si tiene y cómo cancelarla
 - [x] Servidumbre de paso: qué pasa si el terreno no tiene acceso
-- [ ] Franja de 60 metros en la costa: qué se puede construir
+- [x] Franja de 60 metros en la costa: qué se puede construir
 - [ ] Cómo elegir un agrimensor y qué debe entregarte
 - [ ] Qué es la certificación con reserva de prioridad
 - [ ] Comprar con constancia anotada: cómo saber si la parcela está sobrevendida
@@ -60,3 +60,4 @@ Meta: ingresos pasivos con productos digitales (guías PDF) sobre terrenos y tr�
 - 2026-12-05: artículo terrenos-sin-titulo-riesgos-y-saneamiento
 - 2026-12-06: artículo hipoteca-sobre-terreno-como-saber-si-tiene-y-como-cancelarla
 - 2026-12-07: artículo servidumbre-de-paso-que-pasa-si-el-terreno-no-tiene-acceso
+- 2026-12-08: artículo franja-60-metros-costa-que-se-puede-construir
