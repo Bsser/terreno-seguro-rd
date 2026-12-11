@@ -35,7 +35,7 @@ Meta: ingresos pasivos con productos digitales (guías PDF) sobre terrenos y tr�
 - [x] Franja de 60 metros en la costa: qué se puede construir
 - [x] Cómo elegir un agrimensor y qué debe entregarte
 - [x] Qué es la certificación con reserva de prioridad
-- [ ] Comprar con constancia anotada: cómo saber si la parcela está sobrevendida
+- [x] Comprar con constancia anotada: cómo saber si la parcela está sobrevendida
 - [ ] Uso de suelo: qué preguntar al ayuntamiento antes de construir
 - [ ] Oficina Virtual del Registro Inmobiliario: cómo usarla
 - [ ] Errores al vender un terreno en RD (para vendedores)
@@ -63,3 +63,4 @@ Meta: ingresos pasivos con productos digitales (guías PDF) sobre terrenos y tr�
 - 2026-12-08: artículo franja-60-metros-costa-que-se-puede-construir
 - 2026-12-09: artículo como-elegir-un-agrimensor-y-que-debe-entregarte
 - 2026-12-10: artículo certificacion-con-reserva-de-prioridad
+- 2026-12-11: artículo constancia-anotada-parcela-sobrevendida
