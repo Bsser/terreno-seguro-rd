@@ -37,7 +37,7 @@ Meta: ingresos pasivos con productos digitales (guías PDF) sobre terrenos y tr�
 - [x] Qué es la certificación con reserva de prioridad
 - [x] Comprar con constancia anotada: cómo saber si la parcela está sobrevendida
 - [x] Uso de suelo: qué preguntar al ayuntamiento antes de construir
-- [ ] Oficina Virtual del Registro Inmobiliario: cómo usarla
+- [x] Oficina Virtual del Registro Inmobiliario: cómo usarla
 - [ ] Errores al vender un terreno en RD (para vendedores)
 
 ## Productos siguientes (ideas)
@@ -65,3 +65,4 @@ Meta: ingresos pasivos con productos digitales (guías PDF) sobre terrenos y tr�
 - 2026-12-10: artículo certificacion-con-reserva-de-prioridad
 - 2026-12-11: artículo constancia-anotada-parcela-sobrevendida
 - 2026-12-12: artículo uso-de-suelo-que-preguntar-al-ayuntamiento-antes-de-construir
+- 2026-12-13: artículo oficina-virtual-del-registro-inmobiliario-como-usarla
