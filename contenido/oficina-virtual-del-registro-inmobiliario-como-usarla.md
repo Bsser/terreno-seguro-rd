@@ -61,6 +61,15 @@ Otros trámites tienen sus propias tasas, y algunos requieren además **impuesto
 
 Si eres agrimensor, la Oficina Virtual de **Mensuras Catastrales** es distinta: el acceso se pide por correo a oficinavirtualmensuras@ri.gob.do con tu nombre, cédula, número de CODIA y provincia.
 
+## Si vives fuera del país
+
+Puedes registrarte usando tu pasaporte y pagar las tasas con tarjeta, sin estar en RD. Antes de viajar o enviar dinero, haz esto:
+
+- Pide al vendedor la matrícula o designación catastral y solicita tú mismo la certificación.
+- Compara el nombre y la cédula del titular con los de quien te vende.
+- Guarda una copia de cada solicitud, comprobante de pago y certificación que recibas.
+- Si otra persona va a actuar por ti, consulta con un abogado qué poder necesitas y cómo debe legalizarse.
+
 ## Cuidado con las estafas
 
 - Entra escribiendo tú mismo **ri.gob.do** en el navegador. No abras enlaces que te lleguen por WhatsApp.
