@@ -38,7 +38,7 @@ Meta: ingresos pasivos con productos digitales (guías PDF) sobre terrenos y tr�
 - [x] Comprar con constancia anotada: cómo saber si la parcela está sobrevendida
 - [x] Uso de suelo: qué preguntar al ayuntamiento antes de construir
 - [x] Oficina Virtual del Registro Inmobiliario: cómo usarla
-- [ ] Errores al vender un terreno en RD (para vendedores)
+- [x] Errores al vender un terreno en RD (para vendedores)
 
 ## Productos siguientes (ideas)
 - Kit de plantillas: promesa de venta y contrato de compraventa (revisadas por un abogado antes de venderlas)
@@ -66,3 +66,4 @@ Meta: ingresos pasivos con productos digitales (guías PDF) sobre terrenos y tr�
 - 2026-12-11: artículo constancia-anotada-parcela-sobrevendida
 - 2026-12-12: artículo uso-de-suelo-que-preguntar-al-ayuntamiento-antes-de-construir
 - 2026-12-13: artículo oficina-virtual-del-registro-inmobiliario-como-usarla
+- 2026-12-14: artículo errores-al-vender-un-terreno-en-rd
