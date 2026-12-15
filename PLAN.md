@@ -39,6 +39,16 @@ Meta: ingresos pasivos con productos digitales (guías PDF) sobre terrenos y tr�
 - [x] Uso de suelo: qué preguntar al ayuntamiento antes de construir
 - [x] Oficina Virtual del Registro Inmobiliario: cómo usarla
 - [x] Errores al vender un terreno en RD (para vendedores)
+- [x] Promesa de venta de un terreno: qué es y qué riesgos tiene
+- [ ] Compraventa con financiamiento: cómo comprar un terreno con préstamo bancario
+- [ ] Cómo calcular el precio justo de un terreno en RD (tasación)
+- [ ] Terreno con litis o demanda: cómo saber si hay un proceso judicial
+- [ ] Linderos y colindancias: cómo comprobar que la parcela es la que te venden
+- [ ] Qué es el Tribunal de Tierras y cuándo hay que acudir
+- [ ] Cómo cancelar una oposición o nota preventiva en el Registro de Títulos
+- [ ] Impuesto sobre ganancia de capital al vender un terreno
+- [ ] Terrenos del Estado: cómo saber si una parcela es estatal
+- [ ] Cómo hacer una donación o venta de terreno entre familiares
 
 ## Productos siguientes (ideas)
 - Kit de plantillas: promesa de venta y contrato de compraventa (revisadas por un abogado antes de venderlas)
@@ -67,3 +77,4 @@ Meta: ingresos pasivos con productos digitales (guías PDF) sobre terrenos y tr�
 - 2026-12-12: artículo uso-de-suelo-que-preguntar-al-ayuntamiento-antes-de-construir
 - 2026-12-13: artículo oficina-virtual-del-registro-inmobiliario-como-usarla
 - 2026-12-14: artículo errores-al-vender-un-terreno-en-rd
+- 2026-12-15: artículo promesa-de-venta-de-terreno-que-es-y-que-riesgos-tiene (cola repuesta con 10 temas nuevos)
