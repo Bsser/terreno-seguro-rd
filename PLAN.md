@@ -40,7 +40,7 @@ Meta: ingresos pasivos con productos digitales (guías PDF) sobre terrenos y tr�
 - [x] Oficina Virtual del Registro Inmobiliario: cómo usarla
 - [x] Errores al vender un terreno en RD (para vendedores)
 - [x] Promesa de venta de un terreno: qué es y qué riesgos tiene
-- [ ] Compraventa con financiamiento: cómo comprar un terreno con préstamo bancario
+- [x] Compraventa con financiamiento: cómo comprar un terreno con préstamo bancario
 - [ ] Cómo calcular el precio justo de un terreno en RD (tasación)
 - [ ] Terreno con litis o demanda: cómo saber si hay un proceso judicial
 - [ ] Linderos y colindancias: cómo comprobar que la parcela es la que te venden
@@ -78,3 +78,4 @@ Meta: ingresos pasivos con productos digitales (guías PDF) sobre terrenos y tr�
 - 2026-12-13: artículo oficina-virtual-del-registro-inmobiliario-como-usarla
 - 2026-12-14: artículo errores-al-vender-un-terreno-en-rd
 - 2026-12-15: artículo promesa-de-venta-de-terreno-que-es-y-que-riesgos-tiene (cola repuesta con 10 temas nuevos)
+- 2026-12-16: artículo comprar-terreno-con-prestamo-bancario
