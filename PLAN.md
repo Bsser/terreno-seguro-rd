@@ -42,7 +42,7 @@ Meta: ingresos pasivos con productos digitales (guías PDF) sobre terrenos y tr�
 - [x] Promesa de venta de un terreno: qué es y qué riesgos tiene
 - [x] Compraventa con financiamiento: cómo comprar un terreno con préstamo bancario
 - [x] Cómo calcular el precio justo de un terreno en RD (tasación)
-- [ ] Terreno con litis o demanda: cómo saber si hay un proceso judicial
+- [x] Terreno con litis o demanda: cómo saber si hay un proceso judicial
 - [ ] Linderos y colindancias: cómo comprobar que la parcela es la que te venden
 - [ ] Qué es el Tribunal de Tierras y cuándo hay que acudir
 - [ ] Cómo cancelar una oposición o nota preventiva en el Registro de Títulos
@@ -80,3 +80,4 @@ Meta: ingresos pasivos con productos digitales (guías PDF) sobre terrenos y tr�
 - 2026-12-15: artículo promesa-de-venta-de-terreno-que-es-y-que-riesgos-tiene (cola repuesta con 10 temas nuevos)
 - 2026-12-16: artículo comprar-terreno-con-prestamo-bancario
 - 2026-12-17: artículo precio-justo-de-un-terreno-en-rd-tasacion
+- 2026-12-18: artículo terreno-con-litis-como-saber-si-hay-proceso-judicial
